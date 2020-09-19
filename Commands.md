@@ -1,5 +1,4 @@
-## Discord Commands:
-The following commands can be used with this bot:
+The following Discord commands can be used with this bot:
 
 ### Info:
 These commands return (or create) some kind of (hopefully usefull) information.
